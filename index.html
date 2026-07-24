@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Prueba Frontend Opinator</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <header>
+      <div class="container header">
+        <img
+          src="./resources/assets/logo.png"
+          alt="Logo de la empresa Banco Uban"
+        />
+        <h3 class="text-dark">Tu banco de confianza</h3>
+      </div>
+    </header>
+    <main>
+      <section class="subheader">
+        <div class="container">
+          <h1>Hola</h1>
+          <p class="text-light">
+            Nos gustaría conocer su experiencia sobre el uso de nuestra banca
+            digital. No le llevará más de 1 minuto.
+          </p>
+        </div>
+      </section>
+
+      <form>
+        <section class="slider-grader text-light bg-gradient">
+          <div class="container">
+            <label for="range-input" class="label"
+              >En una escala de 0 a 10, nos recomendaría?</label
+            >
+            <p class="description">Para evaluar deslice el control de abajo</p>
+            <p id="score" class="score">5</p>
+            <div class="range">
+              <input
+                type="range"
+                min="0"
+                max="10"
+                value="5"
+                class="slider"
+                name="range-input"
+                id="range-input"
+              />
+            </div>
+            <div class="legend">
+              <p>Probablemente no</p>
+              <p>Seguro que sí</p>
+            </div>
+          </div>
+          <img
+            src="./resources/assets/hero_phone.png"
+            alt="Imagen de un teléfono y una tarjeta de crédito."
+            class="graphism"
+          />
+        </section>
+
+        <section class="selection-grader">
+          <div class="container">
+            <fieldset class="radio-group">
+              <legend>En general, ¿cómo le atendieron?</legend>
+
+              <label class="card-radio">
+                <input type="radio" name="experience_selection" value="BAD" />
+                <article class="card-content">
+                  <div class="bg-gradient">
+                    <img
+                      src="./resources/assets/person_bad.png"
+                      alt="Mujer mirando su teléfono"
+                    />
+                  </div>
+                  <p>Mal</p>
+                </article>
+              </label>
+
+              <label class="card-radio">
+                <input
+                  type="radio"
+                  name="experience_selection"
+                  value="REGULAR"
+                />
+                <article class="card-content">
+                  <div class="bg-gradient">
+                    <img
+                      src="./resources/assets/person_regular.png"
+                      alt="Hombre sonriendo durante una llamada telefónica"
+                    />
+                  </div>
+                  <p>Regular</p>
+                </article>
+              </label>
+
+              <label class="card-radio">
+                <input
+                  type="radio"
+                  name="experience_selection"
+                  value="NORMAL"
+                />
+                <article class="card-content">
+                  <div class="bg-gradient">
+                    <img
+                      src="./resources/assets/person_normal.png"
+                      alt="Mujer sonriendo durante una llamada telefónica"
+                    />
+                  </div>
+                  <p>Normal</p>
+                </article>
+              </label>
+
+              <label class="card-radio">
+                <input
+                  type="radio"
+                  name="experience_selection"
+                  value="EXCELLENT"
+                />
+                <article class="card-content">
+                  <div class="bg-gradient">
+                    <img
+                      src="./resources/assets/person_excellent.png"
+                      alt="Mujer sonriendo"
+                    />
+                  </div>
+                  <p>Excelente</p>
+                </article>
+              </label>
+            </fieldset>
+          </div>
+        </section>
+
+        <section class="text-input-grader">
+          <div class="container">
+            <label>
+              <span class="text-light">Por favor, especifique</span>
+              <div class="input-container">
+                <input
+                  type="text"
+                  name="text-grade"
+                  placeholder="Escribe tu comentario aquí"
+                />
+                <img
+                  src="./resources/assets/arrow_down_left.png"
+                  alt="Ícono de una flecha apuntando a la diagonal inferior izquierda"
+                  class="arrow-icon"
+                />
+              </div>
+            </label>
+          </div>
+        </section>
+
+        <section class="submit-section">
+          <div class="container">
+            <button type="submit">ENVIAR</button>
+          </div>
+        </section>
+      </form>
+    </main>
+  </body>
+</html>
